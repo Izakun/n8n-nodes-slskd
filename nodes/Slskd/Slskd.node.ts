@@ -14,9 +14,9 @@ import {
 
 export class Slskd implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'slskd',
+		displayName: 'Slskd',
 		name: 'slskd',
-		icon: { light: 'file:slskd.svg', dark: 'file:slskd.svg' },
+		icon: { light: 'file:slskd.svg', dark: 'file:slskd.dark.svg' },
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"] + " : " + $parameter["resource"]}}',
