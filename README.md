@@ -5,24 +5,13 @@
 [![npm version](https://img.shields.io/npm/v/n8n-nodes-slskd.svg)](https://www.npmjs.com/package/n8n-nodes-slskd)
 [![npm downloads](https://img.shields.io/npm/dm/n8n-nodes-slskd.svg)](https://www.npmjs.com/package/n8n-nodes-slskd)
 [![License: MIT](https://img.shields.io/npm/l/n8n-nodes-slskd.svg)](./LICENSE)
-[![n8n verified](https://img.shields.io/badge/n8n-verified%20community%20node-EA4B71)](https://docs.n8n.io/integrations/community-nodes/installation/verified-install/)
 
 Community node for **n8n** to interact with **Slskd**. It lets you automate
 Slskd directly from your n8n workflows using a secure stored credential.
 
-> ✅ **Verified community node** — installable directly from the n8n node panel
-> (self-hosted **and** n8n Cloud).
-
 ## Installation
 
-This is a **verified** community node: in n8n click **+ (Add node)**, search for
-**Slskd**, and add it — no manual install needed.
-
-<details>
-<summary>Manual install (older n8n, or as an unverified package)</summary>
-
 Go to **Settings → Community Nodes → Install** and enter `n8n-nodes-slskd`.
-</details>
 
 ## Operations
 
